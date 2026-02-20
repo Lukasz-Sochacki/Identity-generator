@@ -1,0 +1,162 @@
+[
+  {
+    "gender": "M",
+    "firstName": "Radosław",
+    "lastName": "Stopień",
+    "age": 39,
+    "prettyPhoneNumbers": "230-162-464",
+    "email": "radosław.stopień@gmail.com"
+  },
+  {
+    "gender": "F",
+    "firstName": "Agata",
+    "lastName": "Karwan",
+    "age": 51,
+    "prettyPhoneNumbers": "229-409-147",
+    "email": "agata.karwan@gmail.com"
+  },
+  {
+    "gender": "F",
+    "firstName": "Ania",
+    "lastName": "Bąbel",
+    "age": 56,
+    "prettyPhoneNumbers": "679-487-995",
+    "email": "ania.bąbel@gmail.com"
+  },
+  {
+    "gender": "M",
+    "firstName": "Artur",
+    "lastName": "Bąbel",
+    "age": 24,
+    "prettyPhoneNumbers": "209-212-653",
+    "email": "artur.bąbel@gmail.com"
+  },
+  {
+    "gender": "F",
+    "firstName": "Barbara",
+    "lastName": "Stopień",
+    "age": 56,
+    "prettyPhoneNumbers": "158-222-800",
+    "email": "barbara.stopień@gmail.com"
+  },
+  {
+    "gender": "F",
+    "firstName": "Barbara",
+    "lastName": "Karwan",
+    "age": 71,
+    "prettyPhoneNumbers": "764-892-211",
+    "email": "barbara.karwan@gmail.com"
+  },
+  {
+    "gender": "F",
+    "firstName": "Ania",
+    "lastName": "Bąbel",
+    "age": 51,
+    "prettyPhoneNumbers": "728-025-718",
+    "email": "ania.bąbel@gmail.com"
+  },
+  {
+    "gender": "F",
+    "firstName": "Barbara",
+    "lastName": "Stopień",
+    "age": 47,
+    "prettyPhoneNumbers": "932-423-338",
+    "email": "barbara.stopień@gmail.com"
+  },
+  {
+    "gender": "M",
+    "firstName": "Bartek",
+    "lastName": "Stopień",
+    "age": 56,
+    "prettyPhoneNumbers": "566-918-404",
+    "email": "bartek.stopień@gmail.com"
+  },
+  {
+    "gender": "M",
+    "firstName": "Artur",
+    "lastName": "Kowalski",
+    "age": 52,
+    "prettyPhoneNumbers": "743-759-597",
+    "email": "artur.kowalski@gmail.com"
+  },
+  {
+    "gender": "M",
+    "firstName": "Radosław",
+    "lastName": "Stopień",
+    "age": 72,
+    "prettyPhoneNumbers": "425-709-754",
+    "email": "radosław.stopień@gmail.com"
+  },
+  {
+    "gender": "M",
+    "firstName": "Łukasz",
+    "lastName": "Nowak",
+    "age": 40,
+    "prettyPhoneNumbers": "543-224-516",
+    "email": "łukasz.nowak@gmail.com"
+  },
+  {
+    "gender": "M",
+    "firstName": "Artur",
+    "lastName": "Bąbel",
+    "age": 44,
+    "prettyPhoneNumbers": "806-394-146",
+    "email": "artur.bąbel@gmail.com"
+  },
+  {
+    "gender": "M",
+    "firstName": "Łukasz",
+    "lastName": "Stopień",
+    "age": 22,
+    "prettyPhoneNumbers": "835-189-682",
+    "email": "łukasz.stopień@gmail.com"
+  },
+  {
+    "gender": "F",
+    "firstName": "Katarzyna",
+    "lastName": "Nowak",
+    "age": 71,
+    "prettyPhoneNumbers": "517-039-676",
+    "email": "katarzyna.nowak@gmail.com"
+  },
+  {
+    "gender": "M",
+    "firstName": "Łukasz",
+    "lastName": "Stopień",
+    "age": 70,
+    "prettyPhoneNumbers": "819-824-806",
+    "email": "łukasz.stopień@gmail.com"
+  },
+  {
+    "gender": "F",
+    "firstName": "Ewa",
+    "lastName": "Nowak",
+    "age": 26,
+    "prettyPhoneNumbers": "981-721-675",
+    "email": "ewa.nowak@gmail.com"
+  },
+  {
+    "gender": "F",
+    "firstName": "Barbara",
+    "lastName": "Stopień",
+    "age": 64,
+    "prettyPhoneNumbers": "933-520-701",
+    "email": "barbara.stopień@gmail.com"
+  },
+  {
+    "gender": "F",
+    "firstName": "Katarzyna",
+    "lastName": "Karwan",
+    "age": 46,
+    "prettyPhoneNumbers": "651-349-364",
+    "email": "katarzyna.karwan@gmail.com"
+  },
+  {
+    "gender": "M",
+    "firstName": "Bartek",
+    "lastName": "Stopień",
+    "age": 52,
+    "prettyPhoneNumbers": "887-296-659",
+    "email": "bartek.stopień@gmail.com"
+  }
+]
