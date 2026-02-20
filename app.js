@@ -34,7 +34,7 @@ for (let i = 0; i < 20; i++) {
 
   const lastName = lastNames[Math.floor(Math.random() * lastNames.length)];
 
-  const age = Math.floor(Math.random() * (78 - 18 + 1) + 18);
+  const age = Math.floor(Math.random() * (78 - 18 + 1) + 18).toString();
 
   const email = `${firstName.toLowerCase()}.${lastName.toLowerCase()}@gmail.com`;
 
@@ -50,6 +50,7 @@ for (let i = 0; i < 20; i++) {
 
 const data = JSON.stringify(people, null, 2);
 
+//use fs module
 fs.writeFile('people.json', data, (err) => {
   if (err) {
     console.log('Something went wrong');
